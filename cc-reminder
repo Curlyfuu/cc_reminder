@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Cross-platform script wrapper (Unix/Mac/WSL)
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+exec python "$SCRIPT_DIR/test_ble.py" "$@"
